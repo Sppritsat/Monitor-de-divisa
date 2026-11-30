@@ -1,0 +1,16 @@
+{
+  "monedas_base": ["USD", "EUR", "CNY"],
+  "moneda_objetivo": "MXN",
+  "url_api": "https://api.frankfurter.dev/v2",
+  "intervalo_minutos": 60,
+  "umbral_porcentaje": 1.0,
+  "umbral_acumulado": 2.0,
+  "enfriamiento_horas": 3,
+  "ventana_promedio": 24,
+  "dias_minimos_historico": 30,
+  "dias_carga_inicial": 365,
+  "hora_reporte": "18:00",
+  "timeout_segundos": 10,
+  "carpeta_datos": "data",
+  "carpeta_logs": "logs"
+}
